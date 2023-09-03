@@ -4,6 +4,6 @@ Welcome to the webserv wiki!
 - [Subject](https://github.com/world-famous-webserv/webserv/wiki/Subject)
 
 # Requirement
-- [ ] 과제 분석
+- [x] 과제 분석
 
 # Reference
