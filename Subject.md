@@ -53,6 +53,7 @@ In the configuration file, you should be able to:
     - Your program should call the CGI with the file requested as first argument. 
     - The CGI should be run in the correct directory for relative path file access. 
     - Your server should work with one CGI (php-CGI, Python, and so forth).
+
  You must provide some configuration files and default basic files to test and demonstrate every feature works during evaluation.
 
 > **_INFO:_**  If you’ve got a question about one behavior, you should compare your program behavior with NGINX’s. For example, check how does server_name work. We’ve shared with you a small tester. It’s not mandatory to pass it if everything works fine with your browser and tests, but it can help you hunt some bugs.
