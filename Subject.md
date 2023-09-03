@@ -25,10 +25,12 @@
 
 # For MacOS only
 > **_NOTE:_**  Since MacOS doesn’t implement write() the same way as other Unix OSes, you are allowed to use fcntl(). You must use file descriptors in non-blocking mode in order to get a behavior similar to the one of other Unix OSes
+
 > **_WARNING:_** However, you are allowed to use fcntl() only as follows: fcntl(fd, F_SETFL, O_NONBLOCK, FD_CLOEXEC); Any other flag is forbidden.
 
 # Configuration file
 > **_INFO:_**  You can get some inspiration from the 'server' part of NGINX configuration file.
+
 In the configuration file, you should be able to:
 - Choose the port and host of each 'server'.
 - Setup the **server_names** or not.
@@ -54,7 +56,9 @@ In the configuration file, you should be able to:
  You must provide some configuration files and default basic files to test and demonstrate every feature works during evaluation.
 
 > **_INFO:_**  If you’ve got a question about one behavior, you should compare your program behavior with NGINX’s. For example, check how does server_name work. We’ve shared with you a small tester. It’s not mandatory to pass it if everything works fine with your browser and tests, but it can help you hunt some bugs.
+
 > **_WARNING:_** The important thing is resilience. Your server should never die.
+
 > **_WARNING:_** Do not test with only one program. Write your tests with a more convenient language such as Python or Golang, and so forth. Even in C or C++ if you want to.
 
 # Bonus part
