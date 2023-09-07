@@ -1,3 +1,36 @@
+# External functs.
+- Everything in C++ 98.
+- stat
+- signal
+- socketpair
+- setsockopt
+- getaddrinfo
+- freeaddrinfo
+- getsockname
+- getprotobyname
+- htons, htonl, ntohs, ntohl
+- fcntl
+- socket
+- bind
+- connect
+- listen
+- accept
+- close
+- read, write
+- access
+- poll
+- select
+- epoll (epoll_create, epoll_ctl, epoll_wait),
+- kqueue (kqueue, kevent)
+- execve
+- dup, dup2
+- pipe
+- strerror, gai_strerror, errno
+- fork
+- waitpid
+- kill
+- opendir, readdir, chdir, closedir
+
 # Requirements
 - Your program has to take a configuration file as argument, or use a default path.
 - You can’t execve another web server.
